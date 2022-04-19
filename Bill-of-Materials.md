@@ -1,0 +1,1 @@
+[Bill of Materials](https://github.com/verlab/hero_common/blob/nodemcu/hero_resources/schematic/EAGLE/projects/hero_v2.6/board_2022-04-19/CAMOutputs/Assembly/board.txt)
