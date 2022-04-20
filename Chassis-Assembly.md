@@ -6,6 +6,12 @@ In the end, it is expected to get the robot as in the image below.
 ![hero_view](https://user-images.githubusercontent.com/14208261/164281570-9db151b4-c538-479a-b654-469616ad4e62.png)
 
 # What components do I need to buy?
+- 2 rubber rings 50mm;
+- 2 M3x20mm bolt with nut and pressure washer;
+- 16 M2.5x10mm screws self-tapping;
+- 2 mouse rotary encoder >= 48 pulse;
+- 2 bearings 623zz 3x10x4
+- 2 steel balls 4mm diameter;
 
 # What parts do I need to print?
 
