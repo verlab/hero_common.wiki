@@ -4,7 +4,7 @@
 
 <img src="https://user-images.githubusercontent.com/14208261/164253394-e5d10488-4852-4313-853b-5e497f908437.jpg" alt="hero_cover_5" width="300px"/>
 
-## Requirements:
+## Requirements
 The robot was designed so that it is easy to assemble and reproduce. To build and operate a robot, you need:
 
 - Order some electronic components, motors, screws, etc...
@@ -12,10 +12,10 @@ The robot was designed so that it is easy to assemble and reproduce. To build an
 - Skills with soldering iron (SMD);
 - Programming practice (Arduino, ROS);
 
-## Tutorials:
+## Tutorials
 Here we present some tutorials explaining how to assemble and use the robot!
 1. [[PCB Assembly|PCB-Assembly]]
-2. Chassis Assembly (coming soon)
+2. [[Chassis Assembly|Chassis-Assembly]] (coming soon)
 3. Firmware Programming (coming soon)
 4. ROS Programming (coming soon)
 
