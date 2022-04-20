@@ -1,4 +1,9 @@
-Welcome to the HeRo wiki!
+### Welcome to the HeRo wiki!
+
+<img src="https://user-images.githubusercontent.com/14208261/164253394-e5d10488-4852-4313-853b-5e497f908437.jpg" alt="hero_cover_5" width="300px"/>
+
+
+
 
 Here we present some tutorials explaining how to assemble and use the robot!
 
