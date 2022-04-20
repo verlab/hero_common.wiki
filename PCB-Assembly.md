@@ -30,7 +30,9 @@ Example using the JLCPCB manufacturing service.
 
 
 # How to assemble the PCB? (coming soon)
+With the PCB and all components in hand, let's start assembling the robot's mainboard. 
 
+Tip: Solder the smaller components first.
 
 
 
