@@ -1,8 +1,7 @@
 # Welcome to the HeRo wiki!
 
 > :warning: **That wiki is still in development!**: Due May 1, 2022.
-
-<img src="https://user-images.githubusercontent.com/14208261/164253394-e5d10488-4852-4313-853b-5e497f908437.jpg" alt="hero_cover_5" width="300px"/>
+![hero_view](https://user-images.githubusercontent.com/14208261/164282588-12616cae-14fd-46a3-98aa-fb93370dcca4.png)
 
 ## Requirements
 The robot was designed so that it is easy to assemble and reproduce. To build and operate a robot, you need:
