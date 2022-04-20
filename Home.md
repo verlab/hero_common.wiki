@@ -14,7 +14,7 @@ The robot was designed so that it is easy to assemble and reproduce. To build an
 
 ## Tutorials:
 Here we present some tutorials explaining how to assemble and use the robot!
-1. [PCB Assembly]()
+1. [PCB Assembly](PCB Assembly)
 2. Chassis Assembly (coming soon)
 3. Firmware Programming (coming soon)
 4. ROS Programming (coming soon)
