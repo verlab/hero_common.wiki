@@ -2,7 +2,7 @@ In this tutorial, we provide the list of electronic components and show a step-b
 
 > **The electrical design is open-source and was developed using [Autodesk Eagle](https://www.autodesk.com/products/eagle/overview?term=1-YEAR&tab=subscription) software.**: If you want to extend/modify it, the project is available [here](https://github.com/verlab/hero_common/tree/nodemcu/hero_resources/schematic/EAGLE/projects).
 
-In the end, expect to get a PCB like in the photo below.
+In the end, it is expected to get a PCB like in the figure below.
 
 ![hero_board](https://user-images.githubusercontent.com/14208261/164267370-3bc3a2c2-1908-4f71-ac76-17ab99462a09.jpg)
 
